@@ -97,4 +97,4 @@ I am eager to learn, grow, and contribute to real-world projects.
 ## 📫 Contact | 聯絡方式
 
 - **GitHub:** [iensxn](https://github.com/iensxn)
-- **Email:** [iensxn](tingoooop@gmail.com)
+- **Email:** tingoooop@gmail.com
