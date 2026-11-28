@@ -1,42 +1,47 @@
-Hi, I'm iensxn👋
-#About Me
+Hi, I'm iensxn 👋
+Aspiring IT Professional | AI Application Developer
+👨‍💻 About Me
 
-I am an aspiring IT professional interested in software development, AI applications, and system integration.
+I am an aspiring IT professional interested in Software Development, AI Applications, and System Integration.
 
 I enjoy learning new technologies and applying them through hands-on projects.
 
-#Technical Interests
+🛠️ Technical Interests
 AI Application Development
 Retrieval-Augmented Generation (RAG)
 Frontend & Backend Development
 Vector Search
 Software Development
-
-#Featured Projects
+🚀 Featured Projects
 1. Document QA Chatbot
 
 An AI-powered document question-answering system based on RAG.
+
+Key Features
 
 Document Parsing
 Vector Retrieval
 RAG Pipeline Implementation
 
-View Project
+🔗 View Project
 
 2. Emotion Dictionary AI
 
 An AI-powered emotion dictionary application.
 
+Key Features
+
 Frontend & Backend Development
 AI Feature Integration
 Application Design
 
-View Project
+🔗 View Project
 
-Career Goal
+🎯 Career Goal
 
 Seeking opportunities in the IT industry, with an interest in software development, AI applications, and information technology.
 
-Contact
+I am eager to learn, grow, and contribute to real-world projects.
 
+📫 Contact
 GitHub: https://github.com/iensxn
